@@ -7,10 +7,7 @@
 ![Relocation](https://img.shields.io/badge/Open%20to%20relocation-NYC%20%C2%B7%20Chicago%20%C2%B7%20SF%20Bay%20Area-424242?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Open to work](https://img.shields.io/badge/Open%20to%20work-2EA043?style=for-the-badge)
 
-I like sitting with the people who have the problem, working out what they actually need, and shipping the AI tool that solves it. At Ten Ventra that meant agents and a pricing engine for a real estate client. At the UChicago Data Science Institute it meant graph neural network research for Fermilab. I want to keep doing customer-facing engineering where the hard part is ML. I'm finishing an MS in Applied Data Science at the University of Chicago (expected December 2027), after a BA there in economics and data science (2026).
-
-My economics background is the part most ML engineers don't have. I've modeled $113M of solar loans, analyzed building energy use, and trained models on a GPU cluster, so I can talk about power, capital and compute in the same conversation.
-
+I like sitting with the people who have the problem, working out what they actually need, and shipping the AI tool that solves it. I'm finishing an MS in Applied Data Science at the University of Chicago (expected December 2027), after a BA there in economics and data science (2026).
 ---
 
 ## Pinned work
